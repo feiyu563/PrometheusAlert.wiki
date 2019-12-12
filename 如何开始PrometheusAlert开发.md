@@ -37,7 +37,7 @@ set CGO_LDFLAGS=-g -O2
 set PKG_CONFIG=pkg-config
 set GOGCCFLAGS=-m64 -mthreads -fmessage-length=0 -fdebug-prefix-map=C:\Users\ADMINI~1\AppData\Local\Temp\go-build817249894=/tmp/go-build -gno-record-gcc-switches
 ```
-我当前的go path为 D:\code\golang,进入该目录下,创建三个文件夹
+我当前的go path为 D:\code\golang (**注意:默认安装的go path跟我的是不一样的,请根据你自己的环境来进行配置**),进入该目录下,创建三个文件夹
 ```
 D:\code\golang
 
