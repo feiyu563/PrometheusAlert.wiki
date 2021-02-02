@@ -3,8 +3,8 @@ PrometheusAlert开发环境配置
 
 推荐环境
 
-1) go version > go 1.14 [golang下载](https://golang.org/dl/)
-2) 包管理工具 go mod(go 1.14默认包含)
+1) go version > go 1.15 [golang下载](https://golang.org/dl/)
+2) 包管理工具 go mod(go 1.15默认包含)
 3) 推荐同时安装git
 
 Clone项目代码
